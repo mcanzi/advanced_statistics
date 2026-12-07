@@ -1,7 +1,7 @@
 slide_palette <- list(
-  pandan = "#a9cbe0", hornbill = "#d9b56a", kingfisher = "#f2917a", orchid = "#8fb8a8",
-  mist = "#dfe6ea", moss = "#7d8d99", muted = "#8a9aa6", floor_col = "#1e2830",
-  vine = "#34444f", dim_col = "#26333d", qr_dark = "#1e2830", qr_light = "#dfe6ea"
+  pandan = "#96bcd4", hornbill = "#d2b370", kingfisher = "#e18b75", orchid = "#91b6a9",
+  mist = "#dde5e9", moss = "#657786", muted = "#8d9ba5", floor_col = "#0e1216",
+  vine = "#2a343c", dim_col = "#1b2228", qr_dark = "#0e1216", qr_light = "#dde5e9"
 )
 list2env(slide_palette, envir = environment())
 
@@ -17,14 +17,14 @@ knitr::opts_chunk$set(
 
 plot_font <- ""
 if (requireNamespace("ragg", quietly = TRUE) && requireNamespace("systemfonts", quietly = TRUE)) {
-  plot_font <- "Atkinson Hyperlegible Slides"
+  plot_font <- "Atkinson Hyperlegible Next Slides"
   if (!plot_font %in% systemfonts::registry_fonts()$family) {
     systemfonts::register_font(
       plot_font,
-      plain = "fonts/AtkinsonHyperlegible-Regular.ttf",
-      bold = "fonts/AtkinsonHyperlegible-Bold.ttf",
-      italic = "fonts/AtkinsonHyperlegible-Italic.ttf",
-      bolditalic = "fonts/AtkinsonHyperlegible-BoldItalic.ttf"
+      plain = "fonts/AtkinsonHyperlegibleNext-Regular.ttf",
+      bold = "fonts/AtkinsonHyperlegibleNext-Bold.ttf",
+      italic = "fonts/AtkinsonHyperlegibleNext-Italic.ttf",
+      bolditalic = "fonts/AtkinsonHyperlegibleNext-BoldItalic.ttf"
     )
   }
   knitr::opts_chunk$set(dev = "ragg_png")
@@ -54,7 +54,7 @@ options(
 
 lecture_file <- sub("\\..*$", ".html", basename(knitr::current_input()))
 lecture_count <- max(as.integer(substr(list.files(pattern = "^[0-9]{2}_.*\\.(Rmd|qmd)$"), 1, 2)))
-lecture_label <- sprintf('"lecture %s / %s"', substr(lecture_file, 1, 2), lecture_count)
+lecture_label <- sprintf('"Lecture %d of %d"', as.integer(substr(lecture_file, 1, 2)), lecture_count)
 slides_url <- paste0("https://mcanzi.de/advanced_statistics/", lecture_file)
 
 qr_uri <- ""

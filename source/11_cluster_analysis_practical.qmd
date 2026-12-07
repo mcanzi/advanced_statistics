@@ -296,7 +296,7 @@ Each cluster stands out on one or two dimensions. Clusters that mix registers ca
 _Source: Gentner et al. (2006), Nature_
 :::
 
-## Task 6: two halves
+## Task 6: two halves {.smaller}
 
 Clusters that come back in new data are more convincing. Split the texts at random into two halves, and cluster each half separately.
 

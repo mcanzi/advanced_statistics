@@ -33,7 +33,7 @@ options(width = 70, pillar.print_min = 4, pillar.print_max = 4)
 _Source: Banks et al. (2015), Science Advances_
 :::
 
-## How this session works
+## How this session works {.smaller}
 
 In this session you run a complete GAMM analysis on a new data set, on your own or in pairs.
 
