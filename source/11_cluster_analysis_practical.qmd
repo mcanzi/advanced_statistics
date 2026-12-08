@@ -91,7 +91,7 @@ The registers have their own areas, but they overlap, and forum discussions and 
 # Clustering the texts
 
 ::: {.fact}
-`Did you know:` each starling in a flock adjusts its flight to six or [seven]{.hl} of its nearest neighbours, however far away they are. This keeps a flock together when its density changes.
+`Did you know:` each starling in a flock adjusts its flight to six or [seven]{.hl} of its nearest neighbours, however far away they are. Tracking a fixed number of neighbours keeps a flock together when its density changes.
 
 _Source: Ballerini et al. (2008), PNAS_
 :::
@@ -133,7 +133,7 @@ feature_sd |>
 
 `first_person` and `nouns` vary most, so they decide the distances on the raw features, and `word_length`, with a standard deviation below 1, counts for almost nothing.
 
-## The trap
+## Clustering raw features
 
 On raw features, the clusters follow the features with the largest numbers. A rate per 1,000 words of nouns varies more than a rate of conjuncts because nouns are more frequent, which says nothing about how important nouns are for telling texts apart.
 

@@ -103,7 +103,7 @@ p_res <- ggplot(mutate(mean_traj, res = residuals(m_line)), aes(time, res)) +
 p_fit + p_res
 ```
 
-The line misses the shape, and the residuals follow a pattern: neighbouring residuals are similar. This is [autocorrelation]{.hl}, and it makes standard errors unreliable.
+The line misses the shape, and the residuals follow a pattern: neighbouring residuals are similar, a pattern called [autocorrelation]{.hl} that makes standard errors unreliable.
 
 ## Polynomials
 
@@ -298,7 +298,7 @@ To be sure, raise `k` (for example to 15) and refit. If the curves and the edf b
 
 . . .
 
-In Sóskuthy's (2018) workshop example, `gam.check()` flagged smooths whose wiggliness simulations showed to be fine. Use these checks as guides, together with the plots.
+In Sóskuthy's (2018) workshop example, `gam.check()` flagged smooths whose wiggliness simulations had found to be fine. Use these checks as guides, together with the plots.
 
 # Comparing curves
 
@@ -376,7 +376,7 @@ Sóskuthy's (2018) recommendations:
 
 He calls the binary smooth probably ideal when, as here, a single difference between two curves is the question.
 
-## The catch {.smaller}
+## Dependent measurements {.smaller}
 
 These models treat all 2,200 measurements as independent, although 11 come from each token and 110 from each speaker.
 

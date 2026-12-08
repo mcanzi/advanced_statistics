@@ -187,7 +187,7 @@ A [raincloud plot]{.hl} from `{ggridges}` shows the shape of the distribution ab
 ## Axes
 
 - A bar shows a value by its [length]{.hl}, so its axis must start at zero
-- Points and lines show values by [position]{.hl}, so their axis can zoom in on the range that matters
+- Points and lines show values by [position]{.hl}, so their axis can zoom in on the range of interest
 
 Free scales in facets and log scales are fine as long as the axis title or caption says so.
 
@@ -285,7 +285,7 @@ p_ordered <- ggplot(twelve, aes(x = rt, y = fct_reorder(word, rt))) +
 p_alpha + p_ordered & labs(x = "Mean RT (ms)")
 ```
 
-Alphabetical order is rarely the order that matters. `fct_reorder()` sorts the categories by a value, here the mean RT.
+Alphabetical order is rarely a meaningful order. `fct_reorder()` sorts the categories by a value, here the mean RT.
 
 ## Spaghetti
 

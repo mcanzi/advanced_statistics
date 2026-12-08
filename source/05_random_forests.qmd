@@ -218,7 +218,7 @@ tibble(mtry = 1:9) |>
 ```
 
 - Extra trees (`num.trees`) cost computing time but do not make the forest worse. Use enough that results do not change between seeds
-- The settings `mtry` and `min.node.size` matter more. The defaults are often close to the best values, as here (the default in salmon)
+- The settings `mtry` and `min.node.size` have a larger effect. The defaults are often close to the best values, as here (the default in salmon)
 
 # Variable importance
 
@@ -348,7 +348,7 @@ Tagliamonte and Baayen (2012) analysed _was/were_ variation in York with a mixed
 
 . . .
 
-A common workflow: use a forest to explore which predictors matter and how, then test specific hypotheses with a (mixed) regression model.
+A common workflow: use a forest to explore which predictors are important and what shape their effects take, then test specific hypotheses with a (mixed) regression model.
 
 ## Reporting
 

@@ -358,7 +358,7 @@ dimnames(phi) <- list(attitude_of[colnames(efa$loadings)], attitude_of[colnames(
 knitr::kable(round(phi, 2))
 ```
 
-The simulation correlates status with solidarity at 0.2, status with vitality at 0.3, and solidarity with vitality at 0.5. Varimax would force all three to zero.
+The simulation correlates status with solidarity at .2, status with vitality at .3, and solidarity with vitality at .5. Varimax would force all three to zero.
 
 ## Checking against the true model
 

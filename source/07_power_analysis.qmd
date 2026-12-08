@@ -200,7 +200,7 @@ _Source: Thoen, How, Chiou & Marshall (2014), Science_
 
 ## The plan
 
-We plan a picture-naming study with younger and older adults, and the question is an interaction: does the frequency of a picture's name matter more for older than for younger adults?
+We plan a picture-naming study with younger and older adults, and the question is an interaction: does the frequency of a picture's name have a larger effect for older than for younger adults?
 
 - `{simr}` simulates from an `lmer()` or `glmer()` model, refits it and tests a fixed effect, many times (Green & MacLeod, 2016). The model can come from a [pilot study]{.hl}, or be built from scratch with `makeLmer()`
 - `fixef<-` sets the effect size; `extend()` and `powerCurve()` vary the sample size
@@ -224,7 +224,7 @@ The pilot estimate of the interaction is noisy, and it may be large by chance. P
 
 . . .
 
-Instead, decide on the [smallest effect of interest]{.hl}: the smallest difference that would matter for the theory. Here we say the slopes should differ by at least 0.015 on the log scale, about 1.5% per log unit of frequency.
+Instead, decide on the [smallest effect of interest]{.hl}: the smallest difference that would be relevant to the theory. Here we say the slopes should differ by at least 0.015 on the log scale, about 1.5% per log unit of frequency.
 
 ```{r}
 fixef(m_pilot)["freq_c:group"] <- -0.015
@@ -312,7 +312,7 @@ m_scratch <- makeLmer(log_latency ~ freq_c * group + (1 + freq_c | participant) 
 
 . . .
 
-The random-effect variances matter as much as the fixed effect. Because they are estimates too, try a plausible range and see how much the power changes.
+The random-effect variances affect power as much as the fixed effect does. Because they are estimates too, try a plausible range and see how much the power changes.
 
 # Post hoc power
 
@@ -336,8 +336,8 @@ Heinsberg and Weeks (2022) simulated the same mouse experiment, run in parallel 
 
 | | Estimate (95% CI) | p | Post hoc power | True effect | True power |
 |:--|:--|:--|:--|:--|:--|
-| A | 0.290 (−0.002, 0.582) | .052 | 0.584 | 0.402 | 0.841 |
-| B | 0.275 (−0.002, 0.553) | .052 | 0.537 | 0.201 | 0.322 |
+| A | 0.290 (−0.002, 0.582) | .052 | .584 | 0.402 | .841 |
+| B | 0.275 (−0.002, 0.553) | .052 | .537 | 0.201 | .322 |
 
 . . .
 

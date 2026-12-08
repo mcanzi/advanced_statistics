@@ -104,7 +104,7 @@ lex
 
 . . .
 
-`r nrow(lex)` rows: one per participant and word. `?lexical_decision_l2` gives the true effects: frequent words are faster, long words are slower, L2 speakers are slower overall, and frequency matters more for them.
+`r nrow(lex)` rows: one per participant and word. `?lexical_decision_l2` gives the true effects: frequent words are faster, long words are slower, L2 speakers are slower overall, and frequency has a larger effect for them.
 
 ## A first look
 
@@ -309,7 +309,7 @@ coef(lm(log(rt) ~ group, data = lex))
 
 . . .
 
-With [sum coding]{.hl} (−1 and 1 here, R's `contr.sum()` gives L1 = 1), the intercept is the mean of the two group means, and `group1` is half the difference between them. This matters once we add interactions.
+With [sum coding]{.hl} (−1 and 1 here, R's `contr.sum()` gives L1 = 1), the intercept is the mean of the two group means, and `group1` is half the difference between them. The coding changes what the other coefficients mean once we add interactions.
 
 ## Two continuous predictors
 
@@ -359,7 +359,7 @@ Frequent words tend to be short.
 
 ## Collinearity
 
-- When predictors overlap, each coefficient rests on the part of the predictor the others do not share, so standard errors grow. This is [collinearity]{.hl}
+- When predictors overlap, each coefficient rests on the part of the predictor the others do not share, so standard errors grow: [collinearity]{.hl}
 - Check it with a correlation matrix or variance inflation factors (`car::vif()`), and think about which predictors the design really needs
 
 # Interactions
@@ -394,7 +394,7 @@ frames(list(group_frame(FALSE), group_frame(TRUE)),
        alt = "Mean log RT per word against log frequency for L1 and L2 speakers, then a regression line for each group")
 ```
 
-Frequency matters more for L2 speakers: the lines are not parallel.
+Frequency has a larger effect for L2 speakers: the lines are not parallel.
 
 ## Fitting an interaction in R
 

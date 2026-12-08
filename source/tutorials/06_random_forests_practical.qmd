@@ -300,7 +300,7 @@ The mixed model gives the direction and size of each effect, with standard error
 
 :::
 
-### 4.3 The trap with a single measure
+### 4.3 A forest with f0 alone
 
 Fit a forest with `f0` as its only predictor. Compare its OOB accuracy with its accuracy on held-out speakers. What does the difference tell you?
 

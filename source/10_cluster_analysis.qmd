@@ -328,7 +328,7 @@ table(older$stop, cutree(hc, k = 3))
 
 `dist()` computes the distances, `hclust()` merges, and `cutree()` cuts the tree into `k` clusters, or at a height `h`. `"ward.D2"` is Ward's method on Euclidean distances. One tree gives the clusterings for every `k` at once.
 
-## Linkage matters {.smaller}
+## Three linkage methods {.smaller}
 
 ```{r}
 X_young <- scale(younger[c("vot", "f0_st")])

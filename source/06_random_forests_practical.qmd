@@ -66,7 +66,7 @@ accent
 
 1. How many tokens are there per speaker and per group?
 2. Compute speaker means for each measure, and plot them by L1. Which measures separate the groups?
-3. What accuracy would you get by always guessing the same L1? This is your baseline
+3. What accuracy would you get by always guessing the same L1? That accuracy is your baseline
 
 ```{r}
 #| label: task-1
@@ -136,12 +136,12 @@ enframe(rf_all$variable.importance) |>
 
 OOB accuracy: `r round(1 - rf_all$prediction.error, 3)`. Before you go on: f0 and H1–H2 have no link with L1 in the simulation. Why could the forest find them useful?
 
-## Task 3: the trap
+## Task 3: measures with no link to L1
 
 Every speaker's 40 tokens are in the data. A tree's bootstrap sample therefore almost always contains other tokens of the speaker whose OOB token it predicts.
 
 - f0 and H1–H2 vary between speakers but little within them, like a [speaker fingerprint]{.hl}. The forest can recognise the speaker and look up their L1
-- That does not help with a new speaker, which is what the research question is about
+- Recognising the speaker does not help with a new speaker, which is what the research question is about
 
 . . .
 
@@ -269,7 +269,7 @@ speaker_votes <- cv_l1 |>
   mutate(pred = if_else(italian > 0.5, "Italian", "English"))
 ```
 
-## Task 7: how do the measures matter?
+## Task 7: how do the measures affect the prediction?
 
 Fit a probability forest with the three measures on all data, and draw a partial dependence plot for VOT, as in lecture 5.
 
