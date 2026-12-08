@@ -1179,7 +1179,7 @@ Dr Massimiliano Canzi
 <ol type="1">
 <li class="fragment">How many tokens are there per speaker and per group?</li>
 <li class="fragment">Compute speaker means for each measure, and plot them by L1. Which measures separate the groups?</li>
-<li class="fragment">What accuracy would you get by always guessing the same L1? This is your baseline</li>
+<li class="fragment">What accuracy would you get by always guessing the same L1? That accuracy is your baseline</li>
 </ol>
 </section>
 <section id="checkpoint-1" class="slide level2">
@@ -1230,12 +1230,12 @@ Dr Massimiliano Canzi
 </div>
 <p>OOB accuracy: 0.907. Before you go on: f0 and H1–H2 have no link with L1 in the simulation. Why could the forest find them useful?</p>
 </section>
-<section id="task-3-the-trap" class="slide level2">
-<h2>Task 3: the trap</h2>
+<section id="task-3-measures-with-no-link-to-l1" class="slide level2">
+<h2>Task 3: measures with no link to L1</h2>
 <p>Every speaker’s 40 tokens are in the data. A tree’s bootstrap sample therefore almost always contains other tokens of the speaker whose OOB token it predicts.</p>
 <ul>
 <li class="fragment">f0 and H1–H2 vary between speakers but little within them, like a <span class="hl">speaker fingerprint</span>. The forest can recognise the speaker and look up their L1</li>
-<li class="fragment">That does not help with a new speaker, which is what the research question is about</li>
+<li class="fragment">Recognising the speaker does not help with a new speaker, which is what the research question is about</li>
 </ul>
 <div class="fragment">
 <p>The OOB error assumes independent observations. With grouped data, it rewards predictors that merely identify the group (Roberts et al., 2017).</p>
@@ -1303,8 +1303,8 @@ Dr Massimiliano Canzi
 <li class="fragment">How many of the 30 speakers are classified correctly? How does this compare with the token accuracy?</li>
 </ul>
 </section>
-<section id="task-7-how-do-the-measures-matter" class="slide level2">
-<h2>Task 7: how do the measures matter?</h2>
+<section id="task-7-how-do-the-measures-affect-the-prediction" class="slide level2">
+<h2>Task 7: how do the measures affect the prediction?</h2>
 <p>Fit a probability forest with the three measures on all data, and draw a partial dependence plot for VOT, as in lecture 5.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href aria-hidden="true" tabindex="-1"></a>rf_prob <span class="ot">&lt;-</span> <span class="fu">ranger</span>(f_l1, <span class="at">data =</span> accent, <span class="at">num.trees =</span> <span class="dv">500</span>, <span class="at">probability =</span> ___, <span class="at">seed =</span> <span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>

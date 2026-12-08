@@ -1262,7 +1262,7 @@ Dr Massimiliano Canzi
 </section>
 <section id="the-plan" class="slide level2">
 <h2>The plan</h2>
-<p>We plan a picture-naming study with younger and older adults, and the question is an interaction: does the frequency of a picture’s name matter more for older than for younger adults?</p>
+<p>We plan a picture-naming study with younger and older adults, and the question is an interaction: does the frequency of a picture’s name have a larger effect for older than for younger adults?</p>
 <ul>
 <li class="fragment"><code>{simr}</code> simulates from an <code>lmer()</code> or <code>glmer()</code> model, refits it and tests a fixed effect, many times (Green &amp; MacLeod, 2016). The model can come from a <span class="hl">pilot study</span>, or be built from scratch with <code>makeLmer()</code></li>
 <li class="fragment"><code>fixef&lt;-</code> sets the effect size; <code>extend()</code> and <code>powerCurve()</code> vary the sample size</li>
@@ -1287,7 +1287,7 @@ Dr Massimiliano Canzi
 <h2>Choosing the effect size</h2>
 <p>The pilot estimate of the interaction is noisy, and it may be large by chance. Planning with it repeats the significance filter.</p>
 <div class="fragment">
-<p>Instead, decide on the <span class="hl">smallest effect of interest</span>: the smallest difference that would matter for the theory. Here we say the slopes should differ by at least 0.015 on the log scale, about 1.5% per log unit of frequency.</p>
+<p>Instead, decide on the <span class="hl">smallest effect of interest</span>: the smallest difference that would be relevant to the theory. Here we say the slopes should differ by at least 0.015 on the log scale, about 1.5% per log unit of frequency.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href aria-hidden="true" tabindex="-1"></a><span class="fu">fixef</span>(m_pilot)[<span class="st">&quot;freq_c:group&quot;</span>] <span class="ot">&lt;-</span> <span class="sc">-</span><span class="fl">0.015</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
@@ -1347,7 +1347,7 @@ Time elapsed: 0 h 0 m 9 s</code></pre>
 <span id="cb11-6"><a href aria-hidden="true" tabindex="-1"></a>                      <span class="at">sigma =</span> <span class="fl">0.1</span>, <span class="at">data =</span> design)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
-<p>The random-effect variances matter as much as the fixed effect. Because they are estimates too, try a plausible range and see how much the power changes.</p>
+<p>The random-effect variances affect power as much as the fixed effect does. Because they are estimates too, try a plausible range and see how much the power changes.</p>
 </div>
 </section></section>
 <section>
@@ -1384,17 +1384,17 @@ Time elapsed: 0 h 0 m 9 s</code></pre>
 <td style="text-align: left;">A</td>
 <td style="text-align: left;">0.290 (−0.002, 0.582)</td>
 <td style="text-align: left;">.052</td>
-<td style="text-align: left;">0.584</td>
+<td style="text-align: left;">.584</td>
 <td style="text-align: left;">0.402</td>
-<td style="text-align: left;">0.841</td>
+<td style="text-align: left;">.841</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">B</td>
 <td style="text-align: left;">0.275 (−0.002, 0.553)</td>
 <td style="text-align: left;">.052</td>
-<td style="text-align: left;">0.537</td>
+<td style="text-align: left;">.537</td>
 <td style="text-align: left;">0.201</td>
-<td style="text-align: left;">0.322</td>
+<td style="text-align: left;">.322</td>
 </tr>
 </tbody>
 </table>

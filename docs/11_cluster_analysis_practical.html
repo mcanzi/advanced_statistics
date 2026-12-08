@@ -1168,7 +1168,7 @@ Dr Massimiliano Canzi
 <section id="clustering-the-texts" class="title-slide slide level1">
 <h1>Clustering the texts</h1>
 <div class="fact">
-<p><code>Did you know:</code> each starling in a flock adjusts its flight to six or <span class="hl">seven</span> of its nearest neighbours, however far away they are. This keeps a flock together when its density changes.</p>
+<p><code>Did you know:</code> each starling in a flock adjusts its flight to six or <span class="hl">seven</span> of its nearest neighbours, however far away they are. Tracking a fixed number of neighbours keeps a flock together when its density changes.</p>
 <p><em>Source: Ballerini et al. (2008), PNAS</em></p>
 </div>
 </section>
@@ -1198,8 +1198,8 @@ Dr Massimiliano Canzi
 </div>
 <p><code>first_person</code> and <code>nouns</code> vary most, so they decide the distances on the raw features, and <code>word_length</code>, with a standard deviation below 1, counts for almost nothing.</p>
 </section>
-<section id="the-trap" class="slide level2">
-<h2>The trap</h2>
+<section id="clustering-raw-features" class="slide level2">
+<h2>Clustering raw features</h2>
 <p>On raw features, the clusters follow the features with the largest numbers. A rate per 1,000 words of nouns varies more than a rate of conjuncts because nouns are more frequent, which says nothing about how important nouns are for telling texts apart.</p>
 <div class="fragment">
 <ul>

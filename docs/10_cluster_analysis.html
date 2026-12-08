@@ -1348,8 +1348,8 @@ Dr Massimiliano Canzi
 <p><code>dist()</code> computes the distances, <code>hclust()</code> merges, and <code>cutree()</code> cuts the tree into <code>k</code> clusters, or at a height <code>h</code>. <code>&quot;ward.D2&quot;</code> is Ward’s method on Euclidean distances. One tree gives the clusterings for every <code>k</code> at once.</p>
 </div>
 </section>
-<section id="linkage-matters" class="slide level2 smaller">
-<h2>Linkage matters</h2>
+<section id="three-linkage-methods" class="slide level2 smaller">
+<h2>Three linkage methods</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href aria-hidden="true" tabindex="-1"></a>X_young <span class="ot">&lt;-</span> <span class="fu">scale</span>(younger[<span class="fu">c</span>(<span class="st">&quot;vot&quot;</span>, <span class="st">&quot;f0_st&quot;</span>)])</span>
 <span id="cb15-2"><a href aria-hidden="true" tabindex="-1"></a>d_young <span class="ot">&lt;-</span> <span class="fu">dist</span>(X_young)</span>

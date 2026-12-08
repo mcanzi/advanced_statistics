@@ -1179,7 +1179,7 @@ Dr Massimiliano Canzi
 </div>
 </div>
 </div>
-<p>The line misses the shape, and the residuals follow a pattern: neighbouring residuals are similar. This is <span class="hl">autocorrelation</span>, and it makes standard errors unreliable.</p>
+<p>The line misses the shape, and the residuals follow a pattern: neighbouring residuals are similar, a pattern called <span class="hl">autocorrelation</span> that makes standard errors unreliable.</p>
 </section>
 <section id="polynomials" class="slide level2">
 <h2>Polynomials</h2>
@@ -1345,7 +1345,7 @@ s(time):l1Italian  9 4.924248 0.5732537       0</code></pre>
 <li class="fragment">Look at the fitted curves against the data, compare <code>edf</code> with <code>k&#39;</code>, and use <code>k.check()</code></li>
 </ul>
 <div class="fragment">
-<p>In Sóskuthy’s (2018) workshop example, <code>gam.check()</code> flagged smooths whose wiggliness simulations showed to be fine. Use these checks as guides, together with the plots.</p>
+<p>In Sóskuthy’s (2018) workshop example, <code>gam.check()</code> flagged smooths whose wiggliness simulations had found to be fine. Use these checks as guides, together with the plots.</p>
 </div>
 </section></section>
 <section>
@@ -1451,8 +1451,8 @@ AIC difference: 699.89, model m2 has lower AIC.</code></pre>
 <p>He calls the binary smooth probably ideal when, as here, a single difference between two curves is the question.</p>
 </div>
 </section>
-<section id="the-catch" class="slide level2 smaller">
-<h2>The catch</h2>
+<section id="dependent-measurements" class="slide level2 smaller">
+<h2>Dependent measurements</h2>
 <p>These models treat all 2,200 measurements as independent, although 11 come from each token and 110 from each speaker.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href aria-hidden="true" tabindex="-1"></a><span class="fu">tibble</span>(<span class="at">res =</span> <span class="fu">residuals</span>(m2), <span class="at">lagged =</span> <span class="fu">lag</span>(res), <span class="at">time =</span> price<span class="sc">$</span>time) <span class="sc">|&gt;</span></span>
