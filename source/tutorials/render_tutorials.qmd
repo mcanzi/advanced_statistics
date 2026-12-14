@@ -14,7 +14,7 @@ Each tutorial is written once, with its solutions, and this file makes:
 
 This folder is a Quarto project of its own (`_quarto.yml`), so that rendering a tutorial or this file here does not use the slide options of `source/_quarto.yml` or write into `docs`. Each tutorial's YAML has all its options, because participants get the file on its own.
 
-In a tutorial, everything inside a `::: solution` block counts as solution, text included. Everything else appears on the sheet, including hints and code that participants get, such as a helper function or code with `___` to complete. Classes on headings, such as `{.smaller}`, are left out of the sheet. Unlike the Statistics tutorials, these have no slides of their own and no weekly assignment.
+In a tutorial, everything inside a `::: solution` block counts as solution, text included. Everything else appears on the sheet, including hints and code that participants get, such as a helper function or code with `___` to complete. Classes on headings, such as `{.smaller}`, are left out of the sheet. Unlike the Statistics tutorials, these have no slides of their own.
 
 The sheets are also part of `{konstats}`, in `inst/sheets/advanced`, so that `konstats::get_tutorial(4, ".", course = "advanced")` copies them. When the konstats repository sits next to this one (`../../../konstats` from this folder), the last chunk copies the sheets there too; commit them in konstats as well.
 
