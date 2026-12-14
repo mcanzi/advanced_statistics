@@ -1,4 +1,4 @@
-# Advanced Statistics <img src="logo.svg" align="right" height="139" alt="Advanced Statistics logo, a hexagon with s(x), the smooth term of an additive model" />
+# Advanced Statistics <img src="logo.png" align="right" height="139" alt="Advanced Statistics logo, s(x), the smooth term of an additive model, in front of blue trees" />
 
 Slides and tutorials for Advanced Statistics by Dr Massimiliano Canzi: a refresher of the [Statistics](https://github.com/mcanzi/statistics) course, generalised additive (mixed) models, random forests, power analysis by simulation, factor and cluster analysis, and figures for publication.
 
